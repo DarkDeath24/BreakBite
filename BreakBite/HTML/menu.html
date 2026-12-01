@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - BreakBite</title>
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="language.css">
+<link rel="stylesheet" href="assistant.css">
+</head>
+<body>
+
+
+<header>
+    <h1>BreakBite<span>.</span></h1>
+    <nav>
+        <a href="homepage.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="locations.html">Locations</a>
+        <a href="chefs.html">Chefs</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="login.html">Login</a>
+        <a href="aboutus.html">About Us</a>
+            <button type="button" class="theme-toggle">🌙 Dark Mode</button>
+        <select class="language-select" aria-label="Choose language">
+            <option value="en">English</option><option value="kn">ಕನ್ನಡ</option><option value="hi">हिन्दी</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option>
+        </select>
+    </nav>
+</header>
+
+
+<section class="hero">
+    <p>YOUR CAMPUS FOOD GUIDE</p>
+    <h2>Explore Our <span>College Canteen Menu</span></h2>
+    <p>Choose a canteen, search for food and add your favourites to the cart.</p>
+    <a href="#menu" class="button">Explore Menu</a>
+</section>
+
+<section id="canteens">
+    <h2>Our Canteens</h2>
+
+    <div class="canteen-buttons">
+        <button onclick="changeCanteen('mingosBig')">Mingos Big</button>
+        <button onclick="changeCanteen('mingosSmall')">Mingos Small</button>
+        <button onclick="changeCanteen('hari')">Hari Super Sandwich</button>
+        <button onclick="changeCanteen('mmBig')">MM Foods Big</button>
+        <button onclick="changeCanteen('mmSmall')">MM Foods Small</button>
+    </div>
+</section>
+
+<section id="menu">
+    <h2 id="canteenTitle">Mingos Big Canteen</h2>
+
+    <div class="filters">
+        <select id="foodFilter" onchange="displayMenu()">
+            <option value="all">All Items</option>
+            <option value="veg">Vegetarian</option>
+            <option value="nonveg">Non-Vegetarian</option>
+        </select>
+
+        <input type="text" id="search"
+               placeholder="Search food..."
+               oninput="displayMenu()">
+    </div>
+
+    <div class="food-grid" id="foodList"></div>
+</section>
+
+<section id="cart">
+    <h2>Your Cart</h2>
+    <div id="cartItems">Your cart is empty.</div>
+    <h3>Total: ₹<span id="total">0</span></h3>
+    <button onclick="goToSchedule()">Schedule This Order</button>
+    <button onclick="clearCart()">Clear Cart</button>
+</section>
+
+<section class="about-menu">
+    <h2>About Our Canteen</h2>
+    <p>
+        Explore food from different campus canteens and schedule your order
+        after adding your favourite items to the cart.
+    </p>
+</section>
+
+
+<footer>
+    <h2>BreakBite<span>.</span></h2>
+    <p>
+        <a href="homepage.html">Home</a> |
+        <a href="menu.html">Menu</a> |
+        <a href="locations.html">Locations</a> |
+        <a href="feedback.html">Feedback</a>
+    </p>
+    <p>Contact: +91 XXXXX XXXXX</p>
+    <p>Email: hello@breakbite.campus.edu</p>
+    <p>© 2026 BreakBite. All Rights Reserved.</p>
+</footer>
+
+
+<script src="menu.js"></script>
+    <script src="theme.js"></script>
+    <script src="language.js"></script>
+
+<button class="assistant-button" type="button" onclick="toggleAssistant()">💬 Help</button>
+<section class="assistant-box" id="assistantBox" aria-label="BreakBite Help" style="display:none">
+<div class="assistant-header"><strong>BreakBite Help</strong><button type="button" onclick="toggleAssistant()" aria-label="Close">×</button></div>
+<div class="assistant-content" id="chatContent"><div class="assistant-message">Hi! 👋 I'm the BreakBite help assistant. What would you like to know?</div>
+<div class="assistant-suggestions"><button type="button" onclick="useSuggestion('Timings')">Timings</button><button type="button" onclick="useSuggestion('How to order')">How to order</button><button type="button" onclick="useSuggestion('Payment')">Payment</button><button type="button" onclick="useSuggestion('Locations')">Locations</button><button type="button" onclick="useSuggestion('Forgot password')">Forgot password</button></div></div>
+<div class="assistant-input"><input id="userQuestion" type="text" placeholder="Ask a question..." onkeydown="checkEnter(event)"><button type="button" onclick="askAssistant()">Send</button></div></section>
+
+<script src="assistant.js"></script>
+<script src="visitor.js"></script>
+<script src="account-session.js"></script>
+</body>
+</html>

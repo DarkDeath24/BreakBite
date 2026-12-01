@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - BreakBite</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="language.css">
+<link rel="stylesheet" href="assistant.css">
+</head>
+<body>
+
+
+<header>
+    <h1>BreakBite<span>.</span></h1>
+    <nav>
+        <a href="homepage.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="locations.html">Locations</a>
+        <a href="chefs.html">Chefs</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="login.html">Login</a>
+        <a href="aboutus.html">About Us</a>
+            <button type="button" class="theme-toggle">🌙 Dark Mode</button>
+        <select class="language-select" aria-label="Choose language">
+            <option value="en">English</option><option value="kn">ಕನ್ನಡ</option><option value="hi">हिन्दी</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option>
+        </select>
+    </nav>
+</header>
+
+
+<main class="account-page">
+<section class="account-card">
+<h2>BreakBite Account</h2>
+<p class="account-intro">Sign in, create your student account or recover your password.</p>
+<div class="account-tabs">
+<button type="button" class="tab-button active" data-panel="loginPanel">Login</button>
+<button type="button" class="tab-button" data-panel="registerPanel">Create Account</button>
+<button type="button" class="tab-button" data-panel="forgotPanel">Forgot Password</button>
+</div>
+<div id="loginPanel" class="account-panel">
+<form id="loginForm">
+<label for="loginId">Email / Student ID</label><input id="loginId" type="text" placeholder="Enter your email or student ID" required>
+<label for="password">Password</label><input id="password" type="password" placeholder="Enter your password" required>
+<button type="submit">LOGIN</button><p class="form-message" id="loginMessage" aria-live="polite"></p>
+</form>
+</div>
+<div id="registerPanel" class="account-panel" hidden>
+<form id="registerForm">
+<label for="regName">Full Name</label><input id="regName" type="text" placeholder="Your name" required>
+<label for="regId">Email / Student ID</label><input id="regId" type="text" placeholder="Use a unique email or student ID" required>
+<label for="regPassword">Create Password</label><input id="regPassword" type="password" minlength="6" placeholder="At least 6 characters" required>
+<p class="security-heading">Set your three security questions</p>
+<label for="security1">What is your favourite colour?</label><input id="security1" type="text" required>
+<label for="security2">What is your place of birth?</label><input id="security2" type="text" required>
+<label for="security3">What was the name of your first school?</label><input id="security3" type="text" required>
+<button type="submit">CREATE ACCOUNT</button><p class="form-message" id="registerMessage" aria-live="polite"></p>
+</form>
+</div>
+<div id="forgotPanel" class="account-panel" hidden>
+<form id="forgotForm">
+<label for="forgotId">Registered Email / Student ID</label><input id="forgotId" type="text" required>
+<p class="security-heading">Answer all three security questions</p>
+<label for="answer1">What is your favourite colour?</label><input id="answer1" type="text" required>
+<label for="answer2">What is your place of birth?</label><input id="answer2" type="text" required>
+<label for="answer3">What was the name of your first school?</label><input id="answer3" type="text" required>
+<label for="newPassword">New Password</label><input id="newPassword" type="password" minlength="6" required>
+<button type="submit">RESET PASSWORD</button><p class="form-message" id="forgotMessage" aria-live="polite"></p>
+</form>
+</div>
+<hr>
+<button type="button" class="admin-toggle" id="showAdmin">Admin Login</button>
+<div id="adminLoginPanel" hidden>
+<h3>Administrator Access</h3>
+<form id="adminLoginForm">
+<label for="adminId">Admin ID</label><input id="adminId" type="text" required>
+<label for="adminPassword">Admin Password</label><input id="adminPassword" type="password" required>
+<button type="submit">ADMIN LOGIN</button><p class="form-message" id="adminMessage" aria-live="polite"></p>
+</form>
+<p class="demo-note">Demo admin credentials are provided in README_Updates.txt.</p>
+</div>
+</section>
+<section class="admin-dashboard" id="adminDashboard" hidden>
+<div class="dashboard-heading"><div><h2>BreakBite Admin Dashboard</h2><p>BreakBite website statistics</p></div><button type="button" id="adminLogout">Logout</button></div>
+<div class="stats-grid">
+<div class="stat-card"><span>Total Visitors</span><strong id="statVisitors">0</strong></div>
+<div class="stat-card"><span>Page Views</span><strong id="statViews">0</strong></div>
+<div class="stat-card"><span>Registered Users</span><strong id="statUsers">0</strong></div>
+<div class="stat-card"><span>Orders Scheduled</span><strong id="statOrders">0</strong></div>
+</div>
+<h3>Registered Accounts</h3><div class="table-wrap"><table><thead><tr><th>Name</th><th>Email / Student ID</th></tr></thead><tbody id="userTable"></tbody></table></div>
+<p class="demo-note">Statistics are stored in this browser for this frontend demonstration.</p>
+</section>
+</main>
+
+
+<footer>
+    <h2>BreakBite<span>.</span></h2>
+    <p>
+        <a href="homepage.html">Home</a> |
+        <a href="menu.html">Menu</a> |
+        <a href="locations.html">Locations</a> |
+        <a href="feedback.html">Feedback</a>
+    </p>
+    <p>Contact: +91 XXXXX XXXXX</p>
+    <p>Email: hello@breakbite.campus.edu</p>
+    <p>© 2026 BreakBite. All Rights Reserved.</p>
+</footer>
+
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+    document.getElementById("loginMessage").textContent =
+        "Login successful for this demo.";
+});
+</script>
+
+    <script src="auth.js"></script>
+<script src="theme.js"></script>
+    <script src="language.js"></script>
+
+<button class="assistant-button" type="button" onclick="toggleAssistant()">💬 Help</button>
+<section class="assistant-box" id="assistantBox" aria-label="BreakBite Help" style="display:none">
+<div class="assistant-header"><strong>BreakBite Help</strong><button type="button" onclick="toggleAssistant()" aria-label="Close">×</button></div>
+<div class="assistant-content" id="chatContent"><div class="assistant-message">Hi! 👋 I'm the BreakBite help assistant. What would you like to know?</div>
+<div class="assistant-suggestions"><button type="button" onclick="useSuggestion('Timings')">Timings</button><button type="button" onclick="useSuggestion('How to order')">How to order</button><button type="button" onclick="useSuggestion('Payment')">Payment</button><button type="button" onclick="useSuggestion('Locations')">Locations</button><button type="button" onclick="useSuggestion('Forgot password')">Forgot password</button></div></div>
+<div class="assistant-input"><input id="userQuestion" type="text" placeholder="Ask a question..." onkeydown="checkEnter(event)"><button type="button" onclick="askAssistant()">Send</button></div></section>
+
+<script src="assistant.js"></script>
+<script src="visitor.js"></script>
+<script src="account-session.js"></script>
+</body>
+</html>

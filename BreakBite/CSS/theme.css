@@ -1,0 +1,114 @@
+
+/* BreakBite shared dark/light theme */
+body {
+    transition: background-color .25s ease, color .25s ease;
+}
+.theme-toggle {
+    margin-left: 20px;
+    padding: 9px 14px;
+    border: 1px solid #e8590c;
+    border-radius: 20px;
+    background: transparent;
+    color: #e8590c;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.theme-toggle:hover {
+    background: #e8590c;
+    color: #fff;
+}
+body.dark-mode {
+    background-color: #171717 !important;
+    color: #eeeeee !important;
+}
+body.dark-mode header {
+    background-color: #222222 !important;
+    border-bottom-color: #3b3b3b !important;
+}
+body.dark-mode header h1,
+body.dark-mode nav a,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode p,
+body.dark-mode label,
+body.dark-mode li,
+body.dark-mode td,
+body.dark-mode th,
+body.dark-mode .position,
+body.dark-mode .subtitle,
+body.dark-mode .intro {
+    color: #eeeeee;
+}
+body.dark-mode .hero,
+body.dark-mode .about-hero,
+body.dark-mode .mission,
+body.dark-mode .person,
+body.dark-mode .order,
+body.dark-mode .announcement-card,
+body.dark-mode .chef-card,
+body.dark-mode .feedback-card,
+body.dark-mode .food-card,
+body.dark-mode .combo-card,
+body.dark-mode .location-card,
+body.dark-mode .login-box,
+body.dark-mode .card,
+body.dark-mode .cart-row,
+body.dark-mode .order-box,
+body.dark-mode .bill,
+body.dark-mode .chef-cta,
+body.dark-mode #cart {
+    background-color: #292929 !important;
+    color: #eeeeee !important;
+    border-color: #444444 !important;
+}
+body.dark-mode .date,
+body.dark-mode .chef-image,
+body.dark-mode .food-image,
+body.dark-mode .user-icon,
+body.dark-mode th,
+body.dark-mode .step span {
+    background-color: #383838 !important;
+    color: #eeeeee !important;
+}
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+    background-color: #242424 !important;
+    color: #f5f5f5 !important;
+    border: 1px solid #555555 !important;
+}
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+    color: #aaaaaa !important;
+}
+body.dark-mode footer,
+body.dark-mode .schedule {
+    background-color: #101010 !important;
+}
+body.dark-mode footer p {
+    color: #cccccc !important;
+}
+body.dark-mode .or span {
+    background-color: #444444 !important;
+}
+body.dark-mode .paid {
+    background-color: #24432d !important;
+    color: #d8f5df !important;
+}
+body.dark-mode a:not(.button) {
+    color: #ff9a5c;
+}
+body.dark-mode .theme-toggle {
+    color: #ffb27e;
+    border-color: #ff9a5c;
+}
+body.dark-mode .theme-toggle:hover {
+    background: #e8590c;
+    color: #fff;
+}
+@media (max-width: 800px) {
+    .theme-toggle { margin: 10px 0 0 12px; }
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Chefs - BreakBite</title>
+    <link rel="stylesheet" href="chefs.css">
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="language.css">
+<link rel="stylesheet" href="assistant.css">
+</head>
+<body>
+
+
+<header>
+    <h1>BreakBite<span>.</span></h1>
+    <nav>
+        <a href="homepage.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="locations.html">Locations</a>
+        <a href="chefs.html">Chefs</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="login.html">Login</a>
+        <a href="aboutus.html">About Us</a>
+            <button type="button" class="theme-toggle">🌙 Dark Mode</button>
+        <select class="language-select" aria-label="Choose language">
+            <option value="en">English</option><option value="kn">ಕನ್ನಡ</option><option value="hi">हिन्दी</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option>
+        </select>
+    </nav>
+</header>
+
+
+<section class="hero">
+    <p>MEET OUR TEAM</p>
+    <h2>Our Professional Chefs</h2>
+    <p>Meet the people behind the delicious food at BreakBite.</p>
+</section>
+
+<section class="chefs-section">
+    <div class="section-heading">
+        <p>OUR EXPERTS</p>
+        <h2>Meet Our Chefs</h2>
+    </div>
+
+    <div class="chef-container">
+        <div class="chef-card"><img class="chef-photo" src="https://tse2.mm.bing.net/th?q=indian%20male%20executive%20chef%20portrait%20kitchen&w=600&h=450&c=7&rs=1&p=0" alt="Executive Chef Arjun Nair" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=700&q=85';"><h3>Arjun Nair</h3><p class="position">Executive Chef</p><p>Specializes in traditional Indian cuisine with a modern touch.</p></div>
+        <div class="chef-card"><img class="chef-photo" src="https://tse2.mm.bing.net/th?q=indian%20female%20head%20chef%20portrait%20smiling%20kitchen&w=600&h=450&c=7&rs=1&p=0" alt="Head Chef Meera Krishnan" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=700&q=85';"><h3>Meera Krishnan</h3><p class="position">Head Chef</p><p>Passionate about South Indian cuisine and vegetarian dishes.</p></div>
+        <div class="chef-card"><img class="chef-photo" src="https://tse2.mm.bing.net/th?q=indian%20male%20chef%20cooking%20portrait%20uniform&w=600&h=450&c=7&rs=1&p=0" alt="Sous Chef Rohan Shetty" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=700&q=85';"><h3>Rohan Shetty</h3><p class="position">Sous Chef</p><p>Expert in regional Indian cuisine and local flavours.</p></div>
+        <div class="chef-card"><img class="chef-photo" src="https://tse2.mm.bing.net/th?q=indian%20female%20pastry%20chef%20portrait%20kitchen&w=600&h=450&c=7&rs=1&p=0" alt="Pastry & Beverage Chef Ananya Iyer" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=700&q=85';"><h3>Ananya Iyer</h3><p class="position">Pastry & Beverage Chef</p><p>Creates refreshing drinks and sweet treats for students.</p></div>
+    </div>
+</section>
+
+<section class="chef-cta">
+    <h2>Hungry already?</h2>
+    <p>Explore the menu and schedule your order.</p>
+    <a href="menu.html" class="button">View Menu</a>
+</section>
+
+
+<footer>
+    <h2>BreakBite<span>.</span></h2>
+    <p>
+        <a href="homepage.html">Home</a> |
+        <a href="menu.html">Menu</a> |
+        <a href="locations.html">Locations</a> |
+        <a href="feedback.html">Feedback</a>
+    </p>
+    <p>Contact: +91 XXXXX XXXXX</p>
+    <p>Email: hello@breakbite.campus.edu</p>
+    <p>© 2026 BreakBite. All Rights Reserved.</p>
+</footer>
+
+
+    <script src="theme.js"></script>
+    <script src="language.js"></script>
+
+<button class="assistant-button" type="button" onclick="toggleAssistant()">💬 Help</button>
+<section class="assistant-box" id="assistantBox" aria-label="BreakBite Help" style="display:none">
+<div class="assistant-header"><strong>BreakBite Help</strong><button type="button" onclick="toggleAssistant()" aria-label="Close">×</button></div>
+<div class="assistant-content" id="chatContent"><div class="assistant-message">Hi! 👋 I'm the BreakBite help assistant. What would you like to know?</div>
+<div class="assistant-suggestions"><button type="button" onclick="useSuggestion('Timings')">Timings</button><button type="button" onclick="useSuggestion('How to order')">How to order</button><button type="button" onclick="useSuggestion('Payment')">Payment</button><button type="button" onclick="useSuggestion('Locations')">Locations</button><button type="button" onclick="useSuggestion('Forgot password')">Forgot password</button></div></div>
+<div class="assistant-input"><input id="userQuestion" type="text" placeholder="Ask a question..." onkeydown="checkEnter(event)"><button type="button" onclick="askAssistant()">Send</button></div></section>
+
+<script src="assistant.js"></script>
+<script src="visitor.js"></script>
+<script src="account-session.js"></script>
+</body>
+</html>

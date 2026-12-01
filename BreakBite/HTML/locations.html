@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locations - BreakBite</title>
+    <link rel="stylesheet" href="locations.css">
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="language.css">
+<link rel="stylesheet" href="assistant.css">
+</head>
+<body>
+
+
+<header>
+    <h1>BreakBite<span>.</span></h1>
+    <nav>
+        <a href="homepage.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="locations.html">Locations</a>
+        <a href="chefs.html">Chefs</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="login.html">Login</a>
+        <a href="aboutus.html">About Us</a>
+            <button type="button" class="theme-toggle">🌙 Dark Mode</button>
+        <select class="language-select" aria-label="Choose language">
+            <option value="en">English</option><option value="kn">ಕನ್ನಡ</option><option value="hi">हिन्दी</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option>
+        </select>
+    </nav>
+</header>
+
+
+<section class="page-heading">
+    <h2>Canteen Locations</h2>
+    <p>Choose a campus canteen for your scheduled order.</p>
+</section>
+
+<main class="locations-container">
+    <div class="location-card"><div class="location-icon">🍽️</div><h3>Mingos Big</h3><p>Main Mingo's food outlet.</p><p>📍 Near the main library</p><p><strong>8:00 AM - 6:00 PM</strong></p></div>
+    <div class="location-card"><div class="location-icon">🥤</div><h3>Mingos Small</h3><p>Quick snacks and refreshments.</p><p>📍 Near the sports block</p><p><strong>8:00 AM - 6:00 PM</strong></p></div>
+    <div class="location-card"><div class="location-icon">🥪</div><h3>Hari Super Sandwich</h3><p>Sandwiches, shakes and snacks.</p><p>📍 RVU Campus</p><p><strong>8:30 AM - 5:30 PM</strong></p></div>
+    <div class="location-card"><div class="location-icon">🍛</div><h3>MM Foods Big</h3><p>Meals, rice dishes and South Indian food.</p><p>📍 RVU Campus</p><p><strong>9:00 AM - 5:00 PM</strong></p></div>
+    <div class="location-card"><div class="location-icon">🍔</div><h3>MM Foods Small</h3><p>Quick meals and snacks.</p><p>📍 RVU Campus</p><p><strong>9:00 AM - 5:00 PM</strong></p></div>
+</main>
+
+
+<footer>
+    <h2>BreakBite<span>.</span></h2>
+    <p>
+        <a href="homepage.html">Home</a> |
+        <a href="menu.html">Menu</a> |
+        <a href="locations.html">Locations</a> |
+        <a href="feedback.html">Feedback</a>
+    </p>
+    <p>Contact: +91 XXXXX XXXXX</p>
+    <p>Email: hello@breakbite.campus.edu</p>
+    <p>© 2026 BreakBite. All Rights Reserved.</p>
+</footer>
+
+
+    <script src="theme.js"></script>
+    <script src="language.js"></script>
+
+<button class="assistant-button" type="button" onclick="toggleAssistant()">💬 Help</button>
+<section class="assistant-box" id="assistantBox" aria-label="BreakBite Help" style="display:none">
+<div class="assistant-header"><strong>BreakBite Help</strong><button type="button" onclick="toggleAssistant()" aria-label="Close">×</button></div>
+<div class="assistant-content" id="chatContent"><div class="assistant-message">Hi! 👋 I'm the BreakBite help assistant. What would you like to know?</div>
+<div class="assistant-suggestions"><button type="button" onclick="useSuggestion('Timings')">Timings</button><button type="button" onclick="useSuggestion('How to order')">How to order</button><button type="button" onclick="useSuggestion('Payment')">Payment</button><button type="button" onclick="useSuggestion('Locations')">Locations</button><button type="button" onclick="useSuggestion('Forgot password')">Forgot password</button></div></div>
+<div class="assistant-input"><input id="userQuestion" type="text" placeholder="Ask a question..." onkeydown="checkEnter(event)"><button type="button" onclick="askAssistant()">Send</button></div></section>
+
+<script src="assistant.js"></script>
+<script src="visitor.js"></script>
+<script src="account-session.js"></script>
+</body>
+</html>

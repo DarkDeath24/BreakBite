@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule Your Order - BreakBite</title>
+    <link rel="stylesheet" href="schedule.css">
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="language.css">
+<link rel="stylesheet" href="assistant.css">
+</head>
+<body>
+
+
+<header>
+    <h1>BreakBite<span>.</span></h1>
+    <nav>
+        <a href="homepage.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="locations.html">Locations</a>
+        <a href="chefs.html">Chefs</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="login.html">Login</a>
+        <a href="aboutus.html">About Us</a>
+            <button type="button" class="theme-toggle">🌙 Dark Mode</button>
+        <select class="language-select" aria-label="Choose language">
+            <option value="en">English</option><option value="kn">ಕನ್ನಡ</option><option value="hi">हिन्दी</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option>
+        </select>
+    </nav>
+</header>
+
+
+<section class="page-heading">
+    <h2>Schedule Your Order</h2>
+    <p>Order in advance and receive it at your chosen time.</p>
+</section>
+
+<section class="steps">
+    <div class="step"><span>1</span><p>Order Details</p></div>
+    <div class="step"><span>2</span><p>Schedule</p></div>
+    <div class="step"><span>3</span><p>Location</p></div>
+    <div class="step"><span>4</span><p>Payment</p></div>
+    <div class="step"><span>5</span><p>Confirm</p></div>
+</section>
+
+<main class="order-container">
+
+    <section class="order-box">
+        <h3>Your Cart</h3>
+
+        <table id="cartTable">
+            <tr>
+                <th>Food</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+            </tr>
+
+            <tr class="total">
+                <td colspan="3">Total</td>
+                <td>₹<span id="cartTotal">0</span></td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="order-box">
+        <h3>Select Time</h3>
+
+        <label><input type="radio" name="time" value="11:10 AM">11:10 AM</label>
+        <label><input type="radio" name="time" value="11:20 AM">11:20 AM</label>
+        <label><input type="radio" name="time" value="11:30 AM">11:30 AM</label>
+        <label><input type="radio" name="time" value="1:30 PM" checked>1:30 PM</label>
+        <label><input type="radio" name="time" value="1:40 PM">1:40 PM</label>
+        <label><input type="radio" name="time" value="1:50 PM">1:50 PM</label>
+
+        <label>
+            <input type="radio" name="time" value="other" id="otherTimeOption">
+            Other:
+            <input type="text" id="otherTime" placeholder="Enter time">
+        </label>
+    </section>
+
+    <section class="order-box">
+        <h3>Select Location</h3>
+
+        <p>Choose the canteen where you want to collect your order.</p>
+
+        <label>
+            <input type="radio" name="location" value="Mingos Big">
+            Mingos Big
+        </label>
+
+        <label>
+            <input type="radio" name="location" value="Mingos Small">
+            Mingos Small
+        </label>
+
+        <label>
+            <input type="radio" name="location" value="Hari Super Sandwich">
+            Hari Super Sandwich
+        </label>
+
+        <label>
+            <input type="radio" name="location" value="MM Foods Big">
+            MM Foods Big
+        </label>
+
+        <label>
+            <input type="radio" name="location" value="MM Foods Small">
+            MM Foods Small
+        </label>
+    </section>
+
+    <section class="order-box">
+        <h3>Payment</h3>
+
+        <h4>Amount: ₹<span id="paymentAmount">0</span></h4>
+
+        <label><input type="radio" name="payment" value="UPI" checked>UPI</label>
+        <label><input type="radio" name="payment" value="Card">Card</label>
+        <label><input type="radio" name="payment" value="Campus Wallet">Campus Wallet</label>
+        <label><input type="radio" name="payment" value="Pay at Canteen">Pay at Canteen</label>
+
+        <button id="proceedButton">Proceed</button>
+    </section>
+
+    <section class="order-box" id="review">
+        <h3>Review Your Order</h3>
+
+        <div id="reviewItems">No items in cart.</div>
+
+        <hr>
+
+        <h4>Total: ₹<span id="reviewTotal">0</span></h4>
+
+        <button id="confirmButton">Confirm Order</button>
+    </section>
+
+    <section class="order-box bill" id="bill">
+        <h3>Order Bill</h3>
+
+        <p><strong>Order ID:</strong> <span id="orderId">-</span></p>
+        <p><strong>Canteen:</strong> <span id="billLocation">-</span></p>
+        <p><strong>Time:</strong> <span id="billTime">-</span></p>
+
+        <hr>
+
+        <div id="billItems"></div>
+
+        <h3>Total: ₹<span id="billTotal">0</span></h3>
+
+        <p class="paid" id="billPayment">✓ Payment completed</p>
+    </section>
+
+</main>
+
+
+<footer>
+    <h2>BreakBite<span>.</span></h2>
+    <p>
+        <a href="homepage.html">Home</a> |
+        <a href="menu.html">Menu</a> |
+        <a href="locations.html">Locations</a> |
+        <a href="feedback.html">Feedback</a>
+    </p>
+    <p>Contact: +91 XXXXX XXXXX</p>
+    <p>Email: hello@breakbite.campus.edu</p>
+    <p>© 2026 BreakBite. All Rights Reserved.</p>
+</footer>
+
+
+<script src="schedule.js"></script>
+    <script src="theme.js"></script>
+    <script src="language.js"></script>
+
+<button class="assistant-button" type="button" onclick="toggleAssistant()">💬 Help</button>
+<section class="assistant-box" id="assistantBox" aria-label="BreakBite Help" style="display:none">
+<div class="assistant-header"><strong>BreakBite Help</strong><button type="button" onclick="toggleAssistant()" aria-label="Close">×</button></div>
+<div class="assistant-content" id="chatContent"><div class="assistant-message">Hi! 👋 I'm the BreakBite help assistant. What would you like to know?</div>
+<div class="assistant-suggestions"><button type="button" onclick="useSuggestion('Timings')">Timings</button><button type="button" onclick="useSuggestion('How to order')">How to order</button><button type="button" onclick="useSuggestion('Payment')">Payment</button><button type="button" onclick="useSuggestion('Locations')">Locations</button><button type="button" onclick="useSuggestion('Forgot password')">Forgot password</button></div></div>
+<div class="assistant-input"><input id="userQuestion" type="text" placeholder="Ask a question..." onkeydown="checkEnter(event)"><button type="button" onclick="askAssistant()">Send</button></div></section>
+
+<script src="assistant.js"></script>
+<script src="visitor.js"></script>
+<script src="account-session.js"></script>
+</body>
+</html>

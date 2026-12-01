@@ -1,0 +1,168 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fffaf5;
+    color: #444;
+}
+
+header {
+    background-color: white;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eeeeee;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #241c15;
+}
+
+header h1 span,
+footer h2 span {
+    color: #e8590c;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #241c15;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e8590c;
+}
+
+.button,
+button {
+    display: inline-block;
+    background-color: #e8590c;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.button:hover,
+button:hover {
+    background-color: #c94708;
+}
+
+footer {
+    background-color: #241c15;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 50px;
+}
+
+footer h2 {
+    margin: 0 0 15px;
+}
+
+footer p {
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 6px 0;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #e8590c;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 25px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 5px 8px;
+    }
+}
+
+.page-heading {
+    text-align: center;
+    padding: 55px 20px 30px;
+}
+
+.page-heading h2 {
+    color: #241c15;
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.page-heading p {
+    color: #6b5f51;
+    font-size: 17px;
+}
+
+.locations-container {
+    width: 80%;
+    max-width: 1100px;
+    margin: 0 auto 70px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.location-card {
+    background-color: white;
+    padding: 28px 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+.location-icon {
+    font-size: 45px;
+}
+
+.location-card h3 {
+    color: #241c15;
+}
+
+.location-card p {
+    line-height: 1.6;
+    color: #666;
+}
+
+@media (max-width: 850px) {
+    .locations-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .locations-container {
+        grid-template-columns: 1fr;
+        width: 90%;
+    }
+}

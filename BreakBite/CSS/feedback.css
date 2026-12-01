@@ -1,0 +1,209 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fffaf5;
+    color: #444;
+}
+
+header {
+    background-color: white;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eeeeee;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #241c15;
+}
+
+header h1 span,
+footer h2 span {
+    color: #e8590c;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #241c15;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e8590c;
+}
+
+.button,
+button {
+    display: inline-block;
+    background-color: #e8590c;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.button:hover,
+button:hover {
+    background-color: #c94708;
+}
+
+footer {
+    background-color: #241c15;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 50px;
+}
+
+footer h2 {
+    margin: 0 0 15px;
+}
+
+footer p {
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 6px 0;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #e8590c;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 25px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 5px 8px;
+    }
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #f6d9bc;
+}
+
+.hero h2 {
+    color: #241c15;
+    font-size: 40px;
+    margin: 12px 0;
+}
+
+.hero h2 span {
+    color: #e8590c;
+}
+
+.hero p {
+    line-height: 1.6;
+    color: #6b5f51;
+}
+
+.feedback-section {
+    padding: 55px 20px;
+}
+
+.feedback-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+.feedback-card h2 {
+    text-align: center;
+    color: #241c15;
+}
+
+.intro {
+    text-align: center;
+    line-height: 1.6;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form > label {
+    font-weight: bold;
+    color: #241c15;
+    margin-top: 10px;
+}
+
+input[type="text"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    font-family: Arial, sans-serif;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #e8590c;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.rating {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 8px 0;
+}
+
+.rating label {
+    cursor: pointer;
+}
+
+.rating input {
+    accent-color: #e8590c;
+}
+
+#message {
+    text-align: center;
+    color: #2f6f4e;
+    font-weight: bold;
+    line-height: 1.6;
+}
