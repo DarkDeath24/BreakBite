@@ -97,7 +97,3 @@ Secure authentication with hashed passwords and JWT/sessions
 Real payment gateway integration (UPI/cards)
 Live order tracking and canteen-side order management
 Server-side feedback storage and global analytics
-
-👤 Author
-
-Manya J
