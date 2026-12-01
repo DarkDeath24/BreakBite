@@ -28,26 +28,6 @@ A separate admin login opens a dashboard showing:
 Visitor count and total page views
 Number of registered accounts and a list of them
 Number of scheduled orders
-🗂️ Project Structure
-BreakBite/
-├── homepage.html / .css        # Landing page: specials, combos, locations
-├── menu.html / .css / .js      # Canteen menus, filters, cart
-├── schedule.html / .css / .js  # Order scheduling, payment choice, bill
-├── login.html / .css           # Login, register, forgot password, admin dashboard
-├── auth.js                     # Account + admin logic (localStorage)
-├── account-session.js          # Shows signed-in user / logout in navbar
-├── feedback.html / .css / .js  # Feedback form
-├── locations.html / .css       # Canteen locations
-├── chefs.html / .css           # Chef profiles
-├── announcements.html / .css   # Announcements
-├── aboutus.html / .css         # About the project/team
-├── assistant.js / .css         # Help chatbot
-├── visitor.js                  # Visitor and page-view counter
-├── theme.js / .css             # Dark mode
-└── language.js / .css          # Site-wide translation
-🚀 Getting Started
-
-No installation required.
 
 Clone the repository:
 bash
@@ -60,7 +40,7 @@ Optionally, serve it locally:
 
 bash
 python -m http.server 8000
-# then visit http://localhost:8000/homepage.html
+then visit http://localhost:8000/homepage.html
 
 Requirements: a modern browser and an internet connection (food photos are loaded from online sources, and language translation uses an online endpoint).
 
