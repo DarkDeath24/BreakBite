@@ -1,4 +1,4 @@
-🍽️ BreakBite – Campus Canteen Ordering Website
+ 🍽️ BreakBite – Campus Canteen Ordering Website
 
 BreakBite is a frontend-only web app that lets college students browse canteen menus, build a cart, and schedule food orders in advance, so there's good food, less waiting.
 
